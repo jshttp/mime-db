@@ -136,6 +136,12 @@
   "application/ogg": {
     "compressible": false
   },
+  "application/p21": {
+    "extensions": ["ifc"],
+    "sources": [
+      "https://www.iana.org/assignments/media-types/application/p21"
+    ]
+  },
   "application/pdf": {
     "compressible": false
   },
